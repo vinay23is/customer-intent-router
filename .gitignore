@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+intent_router/routing_log.json
+intent_router/eval_results.csv
+.DS_Store
